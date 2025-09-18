@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro de Atención Primaria de Salud</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="header medico.jpg" alt="Logo del centro de atención">
+    <nav>
+      <ul>
+        <li><a href="#medicos">Médicos Disponibles</a></li>
+        <li><a href="#turnos">Gestión de Turnos</a></li>
+        <li><a href="#guia">Guía de Salud</a></li>
+        <li><a href="#preguntas">Preguntas Frecuentes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <aside>
+      <form>
+        <input type="text" placeholder="Buscar">
+        <button type="submit">Buscar</button>
+      </form>
+    </aside>
+
+    <section id="medicos">
+      <h2>Médicos Disponibles</h2>
+      <!-- Aquí puedes agregar información sobre los médicos disponibles -->
+    </section>
+
+    <section id="turnos">
+      <h2>Gestión de Turnos</h2>
+      <!-- Aquí puedes agregar información sobre la gestión de turnos -->
+    </section>
+
+    <section id="guia">
+      <h2>Guía de Salud</h2>
+      <!-- Aquí puedes agregar información sobre la guía de salud -->
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas Frecuentes</h2>
+      <!-- Aquí puedes agregar las preguntas frecuentes -->
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <h3>Síguenos en redes sociales:</h3>
+      <ul>
+        <li><a href="https://www.facebook.com/">Facebook</a></li>
+        <li><a href="https://www.twitter.com/">Twitter</a></li>
+        <li><a href="https://www.instagram.com/">Instagram</a></li>
+      </ul>
+    </div>
+    <p>&copy; 2023 Centro de Atención Primaria de Salud. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
